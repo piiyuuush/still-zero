@@ -22,10 +22,10 @@ Built on January 1, 2027 as a quiet, distraction-free companion for breaking a b
 
 ## Download & Install
 
-Grab the latest installable APK from the [Releases page](https://github.com/piiyuuush/still-zero/releases/latest) (`StillZero-v1.0.0.apk`) and open it on your Android phone, or install via ADB:
+Grab the latest installable APK from the [Releases page](https://github.com/piiyuuush/still-zero/releases/latest) (`MinimalCounter.apk`, labeled `StillZero-v1.0.0.apk`) and open it on your Android phone, or install via ADB:
 
 ```bash
-adb install -r StillZero-v1.0.0.apk
+adb install -r MinimalCounter.apk
 ```
 
 *(Personal release builds are signed with the Android debug key for direct sideloading.)*
