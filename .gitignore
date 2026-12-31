@@ -1,0 +1,11 @@
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+*.apk
+antigravity_prompt_exact_kotlin_android_port.md
+minimal_counter_android_prototype.html
